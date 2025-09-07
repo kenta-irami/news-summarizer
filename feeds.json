@@ -1,0 +1,7 @@
+{
+  "TechCrunch": "https://techcrunch.com/feed/",
+  "Publickey": "https://www.publickey1.jp/atom.xml",
+  "Zenn (LLM)": "https://zenn.dev/topics/llm/feed",
+  "Qiita (機械学習)": "https://qiita.com/tags/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92/feed",
+  "Google News (AI)": "https://news.google.com/rss/search?q=AI&hl=ja&gl=JP&ceid=JP:ja"
+}
